@@ -1,0 +1,4 @@
+{
+  "learner_a": {"case_1": true, "case_2": false, "case_3": true},
+  "learner_b": {"case_1": true, "case_2": false, "case_3": true}
+}
